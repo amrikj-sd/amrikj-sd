@@ -20,6 +20,9 @@ I specialize in taking products from **idea to production**, including:
 ✅ SSL Configuration & Production Server Management  
 ✅ Team Leadership & Client Communication  
 ✅ Performance Optimization & Monitoring
+✅ Database Design & Optimization (MongoDB, PostgreSQL, MySQL, Redis)
+✅ Event-Driven Architecture using SNS & SQS
+✅ Distributed Caching with ElastiCache/Redis
 
 Currently managing a team of **4-5 developers** and serving as a **technical point of contact (POC)** for clients, translating business requirements into scalable technical solutions.
 
@@ -54,6 +57,7 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 
 ### Databases
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql)
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis)
 
@@ -63,6 +67,9 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 ![Lambda](https://img.shields.io/badge/-AWS%20Lambda-FF9900?style=flat-square&logo=aws-lambda)
 ![ECR](https://img.shields.io/badge/-AWS%20ECR-FF9900?style=flat-square)
 ![CloudWatch](https://img.shields.io/badge/-CloudWatch-FF4F8B?style=flat-square)
+![SNS](https://img.shields.io/badge/-AWS%20SNS-FF9900?style=flat-square)
+![SQS](https://img.shields.io/badge/-AWS%20SQS-FF9900?style=flat-square)
+![ElastiCache](https://img.shields.io/badge/-AWS%20ElastiCache-FF9900?style=flat-square)
 ![Secrets Manager](https://img.shields.io/badge/-Secrets%20Manager-FF9900?style=flat-square)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes)
@@ -93,6 +100,9 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 - ✅ Implemented CI/CD and production deployment strategies
 - ✅ Configured SSL, Nginx, and production environments
 - ✅ Built scalable systems using Kafka and containerized deployments
+- ✅ Designed relational and NoSQL database architectures using PostgreSQL, MongoDB, MySQL, and Redis
+- ✅ Built scalable applications on AWS (EC2, Lambda, ECR, SNS, SQS, ElastiCache, CloudWatch, Secrets Manager)
+- ✅ Implemented high-performance caching solutions using Redis and AWS ElastiCache
 
 ---
 
@@ -113,6 +123,13 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 ✔ Payment Gateway Integration
 ✔ Monitoring & Logging
 ✔ Agile Development
+✔ PostgreSQL, MongoDB, MySQL & Redis
+✔ Database Design & Query Optimization
+✔ AWS Lambda, EC2, ECR, SNS, SQS & ElastiCache
+✔ Kafka & Event-Driven Architecture
+✔ Docker & Kubernetes
+✔ System Architecture & Microservices
+✔ Team Leadership & Client Communication
 ```
 
 ---
