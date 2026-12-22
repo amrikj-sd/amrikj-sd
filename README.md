@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Amrik Jakhu
 
-### Senior MEAN/MERN Stack Developer | Technical Lead | AWS Cloud Engineer
+### Senior MEAN/MERN Stack Developer | Technical Lead | AWS Cloud Engineer | AI Agent Developer
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=amrikj-sd&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
@@ -10,19 +10,21 @@
 
 ## 👨‍💻 About Me
 
-I'm a Senior Full Stack Developer with **7+ years of experience** building scalable web applications, APIs, and cloud-native solutions using the **MEAN/MERN stack and AWS**.
+I'm a Senior Full Stack Developer with **8 years of experience** building scalable web applications, APIs, cloud-native solutions, and AI-powered applications using the **MEAN/MERN stack, AWS, and modern AI technologies**.
 
 I specialize in taking products from **idea to production**, including:
 
 ✅ System Architecture & Application Design  
 ✅ Full Stack Development (MEAN/MERN)  
+✅ AI Agent Development & Agentic Workflows  
+✅ AI Integration using JavaScript/TypeScript Frameworks  
 ✅ AWS Infrastructure & Deployment  
 ✅ SSL Configuration & Production Server Management  
 ✅ Team Leadership & Client Communication  
-✅ Performance Optimization & Monitoring
-✅ Database Design & Optimization (MongoDB, PostgreSQL, MySQL, Redis)
-✅ Event-Driven Architecture using SNS & SQS
-✅ Distributed Caching with ElastiCache/Redis
+✅ Performance Optimization & Monitoring  
+✅ Database Design & Optimization (MongoDB, PostgreSQL, MySQL, Redis)  
+✅ Event-Driven Architecture using SNS & SQS  
+✅ Distributed Caching with ElastiCache/Redis  
 
 Currently managing a team of **4-5 developers** and serving as a **technical point of contact (POC)** for clients, translating business requirements into scalable technical solutions.
 
@@ -32,6 +34,8 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 
 - Build applications from scratch to production deployment
 - Design scalable REST APIs and microservices
+- Develop and integrate AI agents using JavaScript/TypeScript frameworks
+- Implement agentic workflows and AI-powered application features
 - Architect cloud infrastructure on AWS
 - Lead development teams and conduct code reviews
 - Communicate directly with clients and stakeholders
@@ -54,6 +58,17 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js)
 ![Express.js](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express)
 ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs)
+
+### AI & Agentic Development
+![AI Agents](https://img.shields.io/badge/-AI%20Agents-412991?style=flat-square)
+![LangChain.js](https://img.shields.io/badge/-LangChain.js-1C3C3C?style=flat-square)
+![LLM Integration](https://img.shields.io/badge/-LLM%20Integration-412991?style=flat-square)
+![Agentic Workflows](https://img.shields.io/badge/-Agentic%20Workflows-0A7EA4?style=flat-square)
+
+- AI Agent Development using JavaScript/TypeScript
+- LLM Integration and Tool Calling
+- Agentic Workflow Design and Orchestration
+- AI-powered Application Development
 
 ### Databases
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb)
@@ -103,6 +118,8 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 - ✅ Designed relational and NoSQL database architectures using PostgreSQL, MongoDB, MySQL, and Redis
 - ✅ Built scalable applications on AWS (EC2, Lambda, ECR, SNS, SQS, ElastiCache, CloudWatch, Secrets Manager)
 - ✅ Implemented high-performance caching solutions using Redis and AWS ElastiCache
+- ✅ Worked with AI agents and agentic workflows using JavaScript/TypeScript frameworks
+- ✅ Integrated LLMs, AI capabilities, and tool-based interactions into applications
 
 ---
 
@@ -112,6 +129,10 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 ✔ MEAN Stack Development
 ✔ MERN Stack Development
 ✔ REST APIs & Microservices
+✔ AI Agent Development
+✔ Agentic AI Workflows
+✔ JavaScript/TypeScript AI Frameworks
+✔ LLM Integration & Tool Calling
 ✔ System Architecture Design
 ✔ AWS Cloud Solutions
 ✔ Docker & Kubernetes
@@ -127,9 +148,7 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 ✔ Database Design & Query Optimization
 ✔ AWS Lambda, EC2, ECR, SNS, SQS & ElastiCache
 ✔ Kafka & Event-Driven Architecture
-✔ Docker & Kubernetes
 ✔ System Architecture & Microservices
-✔ Team Leadership & Client Communication
 ```
 
 ---
@@ -147,6 +166,7 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 💼 Open to:
 - Senior Full Stack Opportunities
 - Technical Leadership Roles
+- AI & Agentic Development Projects
 - Consulting Projects
 - Cloud Architecture & DevOps Projects
 - Freelance and Enterprise Development
@@ -155,6 +175,6 @@ Currently managing a team of **4-5 developers** and serving as a **technical poi
 
 ---
 
-### "Building scalable products from idea to production with clean architecture, cloud infrastructure, and strong team collaboration."
+### "Building scalable products from idea to production with clean architecture, cloud infrastructure, AI-driven solutions, and strong team collaboration."
 
 ⭐ If you find my repositories useful, feel free to star them!
